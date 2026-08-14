@@ -1,35 +1,38 @@
-# Olá, eu sou o Arlen Vasconcelos! 👋
+# Olá, eu sou Arlen Vasconcelos 👋
 
-### Arquiteto de Soluções | Product Designer (UX/UI) | Especialista em Automação
+## Desenvolvedor de Sistemas e Automação
 
-Sou CEO da Techguia Digital e apaixonado por transformar problemas complexos de negócios em soluções tecnológicas eficientes, elegantes e escaláveis. Atualmente, estou aprofundando minha expertise em Engenharia e Arquitetura de Dados no **NExT - CESAR School**.
+Desenvolvo sistemas web, automações e integrações voltadas à solução de problemas reais de negócios. Minha experiência combina **Laravel/PHP e MySQL**, APIs e fluxos com **n8n**, além de projetos com **Supabase/PostgreSQL, Python/FastAPI e Next.js**.
 
----
+Atuei como **Programador na BrasilSat GPS**, trabalhando no desenvolvimento de um painel para automação de disparos de mensagens via WhatsApp e de uma tela de cadastro e gerenciamento de instaladores. Nesse projeto, utilizei Laravel/PHP, MySQL, JavaScript, APIs, Git/GitHub e princípios de UI/UX.
 
-### 🚀 O que eu faço
-* **Arquitetura Orientada a Eventos:** Criação de ecossistemas reativos conectando bancos de dados (Supabase), mensageria (n8n) e Inteligência Artificial.
-* **Micro SaaS & Ferramentas Internas:** Desenvolvimento ágil focado em resolver dores reais do mercado (como auditoria e agendamentos).
-* **Product Design:** Foco absoluto na experiência do usuário (UX) e em interfaces limpas (UI).
+Também sou fundador da **Techguia Digital**, onde construo MVPs, produtos SaaS, sites e automações para empresas.
 
-### 🛠️ Minha Stack Tecnológica
+## Tecnologias principais
 
-**Dados & Backend**
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+- **Backend:** PHP, Laravel, Python e FastAPI
+- **Bancos de dados:** MySQL, PostgreSQL e Supabase
+- **Frontend:** JavaScript, TypeScript, React, Next.js e Tailwind CSS
+- **Automação e integrações:** n8n, APIs REST e webhooks
+- **Infraestrutura e entrega:** Git, GitHub, Docker, Vercel, AWS, Nginx e Cloudflare
+- **Produto e interface:** Figma, UI/UX e prototipagem
 
-**Automação & IA**
-![n8n](https://img.shields.io/badge/n8n-%23EA4B71.svg?style=for-the-badge&logo=n8n&logoColor=white) ![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white) 
+## Projetos em destaque
 
-**Frontend & Design**
-![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+### [Solar Tech Digital](https://github.com/arlenrub/solar-tech-digital-web)
+Plataforma SaaS para gestão de usinas solares e monitoramento de ROI, com Next.js, Supabase, FastAPI e infraestrutura na AWS.
 
----
+### [Clintech](https://github.com/arlenrub/clintech-landing-page)
+Experiência de agendamento para clínicas, desenvolvida com Next.js, Figma, integração com Cal.com e publicação na Vercel.
 
-### 🏆 Projeto em Destaque
+### [Audit Lab Carvalhal](https://github.com/arlenrub/audit-lab-carvalhal)
+Arquitetura orientada a eventos para monitoramento preditivo e prevenção de fraudes, utilizando Python, Supabase, n8n e Streamlit.
 
-* **[Audit Lab - Monitoramento Proativo](https://tinyurl.com/painel-carvalhal):** Arquitetura Event-Driven (Supabase + n8n + Streamlit + Prophet) para detecção preditiva e alerta de fraudes financeiras em tempo real via WhatsApp.
+## Como utilizo inteligência artificial
 
----
+Utilizo ferramentas de IA como apoio para pesquisa, prototipagem, revisão, documentação e desenvolvimento. A análise do problema, as decisões técnicas, os testes e a validação das entregas permanecem sob minha responsabilidade.
 
-### 📫 Como me encontrar
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arlenvasconcelo/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arlenrub@gmail.com)
+## Contato
+
+- [LinkedIn](https://www.linkedin.com/in/arlenvasconcelo/)
+- [Techguia Digital](https://www.techguiadigital.com/)
