@@ -23,7 +23,7 @@ Também sou fundador da **Techguia Digital**, onde construo MVPs, produtos SaaS,
 Plataforma SaaS para gestão de usinas solares e monitoramento de ROI, com Next.js, Supabase, FastAPI e infraestrutura na AWS.
 
 ### [Clintech](https://github.com/arlenrub/clintech-landing-page)
-Experiência de agendamento para clínicas, desenvolvida com Next.js, Figma, integração com Cal.com e publicação na Vercel.
+Landing page responsiva para clínicas, construída com HTML, CSS e JavaScript, integração com Cal.com e publicação na Vercel.
 
 ### [Audit Lab Carvalhal](https://github.com/arlenrub/audit-lab-carvalhal)
 Arquitetura orientada a eventos para monitoramento preditivo e prevenção de fraudes, utilizando Python, Supabase, n8n e Streamlit.
